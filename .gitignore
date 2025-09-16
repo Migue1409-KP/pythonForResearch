@@ -42,6 +42,8 @@ Thumbs.db
 # Logs
 *.log
 
-# Audio files
+# Multimedia files
 *.mp3
 *.wav
+*.mp4
+*.jpg
