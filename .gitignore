@@ -47,3 +47,9 @@ Thumbs.db
 *.wav
 *.mp4
 *.jpg
+
+
+# Datasets
+*.nc
+*.h5
+*.csv
