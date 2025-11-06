@@ -14,7 +14,7 @@ variables = ['precipitation', 'temperature_max', 'temperature_min']
 # Verify that all exist in dataset
 for var in variables:
     if var not in ds.data_vars:
-        print(f"⚠️ Variable '{var}' not found in dataset!")
+        print(f"Variable '{var}' not found in dataset!")
 
 # --- STEP 4: Convert each variable to DataFrame ---
 dfs = []
@@ -40,7 +40,7 @@ df_sample = df.sample(100000, random_state=42)
 output_csv = "nasa_precip_temp_sample.csv"
 df_sample.to_csv(output_csv, index=False)
 
-print(f"\n✅ CSV file saved as: {output_csv}")
+print(f"\nCSV file saved as: {output_csv}")
 print(f"Total rows saved: {len(df_sample)}")
 print("\nData preview:")
 print(df_sample.head())
