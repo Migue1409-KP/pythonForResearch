@@ -25,6 +25,7 @@ wheels/
 
 # Data files
 **project1/data/
+**finalterm/data/
 
 # IDE
 .vscode/
